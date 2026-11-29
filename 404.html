@@ -1,23 +1,29 @@
 ---
 layout: default
-title: "404: Data Anomaly Detected"
-permalink: 404.html
+title: Page not found
+permalink: /404.html
+sitemap: false
 ---
+<header class="page-head">
+  <h1>404: zero rows returned</h1>
+  <p>The page you asked for doesn't exist, or it moved.</p>
+</header>
 
-<div class="page">
-  <h1 class="page-title">404: Data Anomaly Detected</h1>
+<div class="page-body prose">
+<pre><code>SELECT *
+FROM pages
+WHERE url = '<span data-path>this-page</span>';
 
-  <p class="lead">Oops! It seems you've queried a page that's as elusive as a perfect dataset. We've run the numbers, and unfortunately, this page is statistically significant in its absence.</p>
+-- 0 rows returned</code></pre>
 
-  <p>But don't worry, no need for a regression analysis or machine learning! Here are a few suggestions:</p>
-  
+  <p>Under article 404 of the Rogier Civil Code, a missing page may never be held against the visitor. Try one of these instead:</p>
   <ul>
-    <li>Return to our <a href="{{ site.baseurl }}/">homepage</a> - it's tried, tested, and 100% error-free.</li>
-    <li>Explore my <a href="{{ site.baseurl }}/menu/writing.html">archives</a> - it's like data mining, but for content.</li>
-    <li>If you're feeling lost in the data, why not consult the <a href="{{ site.baseurl }}/legal.html">Legal Disclaimer</a> - this always helps me find my peace.</li>
+    <li><a href="{{ '/' | relative_url }}">Home</a></li>
+    {% for item in site.data.settings.menu %}<li><a href="{{ item.url | relative_url }}">{{ item.name }}</a></li>
+    {% endfor %}
   </ul>
-
-  <p>And if you're still here, why not enjoy a random article? <a href="https://www.nrc.nl/nieuws/2024/01/16/de-buurman-wil-niet-elke-keer-als-hij-over-straat-loopt-gefilmd-worden-a4187176">Here</a> you can read about a court ruling for filming the sidewalk!</p>
-
-  <p>Thanks for visiting, and remember, in the world of data and analytics, every 404 is just an opportunity for more insight!</p>
+  <p>Or read about a Dutch court case on a neighbour who didn't want to be <a href="https://www.nrc.nl/nieuws/2024/01/16/de-buurman-wil-niet-elke-keer-als-hij-over-straat-loopt-gefilmd-worden-a4187176">filmed every time he walked down the street</a> (NRC, in Dutch).</p>
 </div>
+<script>
+  document.querySelectorAll('[data-path]').forEach(function (el) { el.textContent = location.pathname; });
+</script>

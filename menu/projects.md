@@ -1,32 +1,69 @@
 ---
-layout: page
 title: Projects
+description: Research, side projects and board work, mostly where data and law meet.
 permalink: /menu/projects
 ---
 
+## Consent for sale
 
-## My projects: Where data analytics intersects with legal expertise
+*Master's thesis at KPMG IT Assurance & Advisory, 2024*
 
-Greetings! I am Rogier, a dedicated professional harmonizing the realms of data analytics and legal studies.
+More and more websites give you a choice: accept tracking cookies, or pay for
+a version without them. In my thesis on these cookie paywalls I built a
+machine learning model (XGBoost, in Python) that predicts a website's privacy
+value.
 
-### Advocating for tenants' rights
-**Chairman, Stichting Huurdersbelang Stadswonen (Feb'23 – Sept'24)**
+- [Read the thesis](/assets/documents/Thesis_Rogier_Fransen_BAM.pdf) (PDF)
+- [Code on GitHub](https://github.com/RogierFrans/Scriptie)
+- [Background: Meta's paid ad-free Facebook and Instagram](https://tweakers.net/nieuws/215424/meta-begint-met-aanbieden-abonnement-voor-reclamevrij-facebook-en-instagram.html) (Tweakers, in Dutch)
+{: .links}
 
-In my role as Chairman at Stichting Huurdersbelang Stadswonen, I oversee the advocacy for the rights of over 6,800 tenants.
+## Standing up for 6,800 tenant households
 
-![Rogier asking a question during the student housing congres Kences](/assets/img/Foto_Congres.jpg)
+*Chair, Stichting Huurdersbelang Stadswonen, Feb 2023 – Sep 2024*
 
+Stadswonen is Rotterdam's student housing provider, with over 6,800 homes. As
+chair of its tenants' association I advised on tenant policy, negotiated
+multi-party performance agreements with housing corporations and helped
+select a new commissioner for the Supervisory Board. Our legal work ended in a
+court ruling worth almost €8 million for tenants.
 
-### Leadership in academic excellence
-**Chairman of the Master Study Club, RSM STAR (Oct'23 – Present)**
+<figure>
+  <img src="/assets/img/Foto_Congres.jpg" width="2000" height="1334" loading="lazy"
+       alt="Rogier, holding a microphone, asks a question from the audience at a student housing congress">
+  <figcaption>Asking a question at the Kences student housing congress, 2023.</figcaption>
+</figure>
 
-As Chairman of the Master Study Club at RSM STAR, I am responsible for steering the academic and professional development activities for master students. This role demands strategic budget management and coordination with external partners.
+## Predicting flight delays
 
-### Diverse Roles at In Duplo
-**Multiple Committees, In Duplo (Oct'19 – Jul'23)**
+*NUS Business School, Singapore, 2024*
 
-My tenure at In Duplo has been marked by versatility, engaging in various roles from organizing study trips to managing in-house days. These experiences have honed my organizational skills and my ability to apply analytics in diverse contexts.
+For *Predictive Analytics in Business* our group built an XGBoost model that
+predicts flight departure delays. Final grade: A−.
 
-### 'Energietoeslag' in Rotterdam
+## Collective action in the EU
 
-In a significant community-oriented project, I am currently involved in a Rotterdam's 'energietoeslag' for students initiative. for more information see my [website](energietoeslagrotterdam.nl) (in dutch)
+*LLB thesis, Erasmus School of Law*
+
+How should the Netherlands implement the EU Directive on Representative
+Actions ([2020/1828](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32020L1828))?
+My law thesis compares it with Dutch collective action law and makes
+recommendations for a European settlement of consumer rights.
+
+- [Read the thesis](/assets/documents/bachelorthesis_Law.pdf) (PDF, in Dutch)
+{: .links}
+
+## Energy allowance for Rotterdam students
+
+Involved in an initiative to help Rotterdam students claim the municipal
+energy allowance (*energietoeslag*). More on
+[energietoeslagrotterdam.nl](https://energietoeslagrotterdam.nl) (in Dutch).
+
+## Boards and committees
+
+**Chair of the Master Study Club, RSM STAR** (Oct 2023 – Jul 2024).
+Responsible for the team and budget for master's activities with external
+partners.
+
+**Committees, In Duplo** (Oct 2019 – Jul 2023). Organised study trips and
+formal in-house days for students in the Netherlands and abroad.

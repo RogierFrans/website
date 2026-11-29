@@ -1,9 +1,12 @@
-<footer class="footer">
-  {% include social-icons.html %}
-  {% if site.social_links.strava %}
-  <a href="{{ site.social_links.strava }}" target="_blank" title="Follow me on Strava">
-    <img src="/assets/img/5163748.png" alt="strava">
-  </a>
-{% endif %}
-  <div class="post-date"><a href="{{ site.github.url }}/index.html">{{ site.title }} &#8287; | &#8287; 2024 </a></div>
+<footer class="site-footer">
+  <p class="social">
+    <a href="mailto:{{ site.data.settings.email }}">{% include icon.html name="mail" %}Email</a>
+    {% for item in site.data.settings.social %}{% if item.url != "" %}
+    <a href="{{ item.url }}" rel="me">{% include icon.html name=item.icon %}{{ item.name }}</a>
+    {% endif %}{% endfor %}
+  </p>
+  <p>
+    © {{ site.time | date: '%Y' }} {{ site.author }}.
+    <button type="button" class="linkish" data-egg="cookie">This site uses no cookies.</button>
+  </p>
 </footer>

@@ -1,22 +1,13 @@
-disqus:
-  comments: false
-  disqus_shortname: 'https-lenpaul-github-io-lagrange'
-
-google-ID: ''
-
+# Main navigation
 menu:
-- {name: 'Projects', path: 'menu', url: 'projects'}
-- {name: 'Work Experience', path: 'menu', url: 'work'}
-- {name: 'Education', path: 'menu', url: 'education'}
+  - {name: Work, url: /menu/work}
+  - {name: Education, url: /menu/education}
+  - {name: Projects, url: /menu/projects}
 
+email: hello@rogierfransen.com
+
+# Profiles. Entries with an empty url are hidden.
 social:
-- {icon: 'github', link: 'https://www.github.com/RogierFrans'}
-- {icon: 'envelope', link: 'mailto:hello@rogierfransen.com'}
-- {icon: 'strava', link: 'https://www.strava.com/athletes/53040200'}
-
-pagination:
-  next_page: 'Newer'
-  previous_page: 'Older'
-sharing_button_prompt: 'Feel free to share!'
-related_posts: 'You may also enjoy:'
-post_date_prefix: 'Written on'
+  - {name: LinkedIn, icon: linkedin, url: ""}  # TODO: add your LinkedIn URL
+  - {name: GitHub, icon: github, url: "https://github.com/RogierFrans"}
+  - {name: Strava, icon: strava, url: "https://www.strava.com/athletes/53040200"}

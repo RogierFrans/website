@@ -1,29 +1,41 @@
-# Site Build Settings
-
-# Jekyll-paginate-v2 configuration
-#  pagination:
-#   enabled: true
-#   per_page: 5
-#   permalink: '/page/:num/'
-#   title: ':title - page :num of :max'
-#   limit: 0
-#   sort_field: 'date'
-#   sort_reverse: true
-
-# jekyll-paginate configuration
-#paginate:            5
-
-# Build settings
-markdown:            kramdown
-highlighter:         rouge
-permalink:           none
-plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
-
-# Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
-title:		           'Rogier Fransen'
-description:	       ''
-author:              'Rogier Fransen'
-
-url: https://www.rogierfransen.com
+# Site settings
+title: Rogier Fransen
+tagline: Data consultant in Rotterdam
+description: >-
+  Data consultant at Capgemini in Rotterdam, with a background in business
+  analytics and law. Customer data strategy, segmentation and data platforms.
+author: Rogier Fransen
+lang: en
+url: https://rogierfransen.com
 baseurl: ""
 
+social:
+  name: Rogier Fransen
+  links:
+    - https://github.com/RogierFrans
+    - https://www.strava.com/athletes/53040200
+
+# Build settings (everything here is supported by GitHub Pages)
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+      # Preview image for links shared on LinkedIn, WhatsApp, Slack...
+      image: /assets/img/og-card.jpg
+
+exclude:
+  - README.md
+  - LICENSE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .jekyll-cache
+  - .sass-cache

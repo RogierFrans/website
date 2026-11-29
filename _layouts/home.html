@@ -1,36 +1,51 @@
 ---
 layout: default
-title: Home
 ---
-
-{% for post in paginator.posts %}
-<div class="posts">
-  <h1>
-    <a href="{{ site.github.url }}{{ post.url }}">{{ post.title }}</a>
-  </h1>
-  {% if post.image %}
-  <div class="thumbnail-container">
-    <a href="{{ site.github.url }}{{ post.url }}"><img src="{{ site.github.url }}/assets/img/{{ post.image }}"></a>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Rogier<br>Fransen</h1>
+    <p class="lead">{{ page.intro }}</p>
+    <p class="now">{{ page.now | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+    <p class="actions">
+      <a class="button" href="mailto:{{ site.data.settings.email }}">{% include icon.html name="mail" %}Email me</a>
+      {% for item in site.data.settings.social %}{% if item.url != "" %}
+      <a class="icon-link" href="{{ item.url }}" rel="me">{% include icon.html name=item.icon %}{{ item.name }}</a>
+      {% endif %}{% endfor %}
+    </p>
   </div>
-  {% endif %}
-  <p>
-    {{ post.content | strip_html | truncate: 350 }} <a href="{{ site.github.url }}{{ post.url }}">Read more</a>
-    <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> {{ post.date | date_to_string }} - <i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</span>
-  </p>
-</div>
-{% endfor %}
+  <picture class="hero-photo" data-egg="photo">
+    <source srcset="{{ '/assets/img/rogier-560.webp' | relative_url }} 560w, {{ '/assets/img/rogier-280.webp' | relative_url }} 280w" sizes="(max-width: 40em) 9rem, 15rem" type="image/webp">
+    <img src="{{ '/assets/img/rogier-560.jpg' | relative_url }}" width="560" height="700" alt="Portrait of Rogier Fransen">
+  </picture>
+</section>
 
-<!-- Pagination links -->
-<div class="pagination">
-  {% if paginator.next_page %}
-    <a class="pagination-button pagination-active next" href="{{ site.github.url }}{{ paginator.next_page_path }}">{{ site.data.settings.pagination.previous_page }}</a>
-  {% else %}
-    <span class="pagination-button">{{ site.data.settings.pagination.previous_page }}</span>
-  {% endif %}
+<section class="section" aria-labelledby="track-record">
+  <h2 id="track-record">Track record</h2>
+  <ul class="ledger">
+    {% for r in site.data.results %}
+    <li>
+      <span class="figure">{{ r.figure }}</span>
+      <span class="detail">{{ r.what }}<span class="where">{{ r.where }}</span></span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
 
-  {% if paginator.previous_page %}
-    <a class="pagination-button pagination-active" href="{{ site.baseurl }}{{ paginator.previous_page_path }}">{{ site.data.settings.pagination.next_page }}</a>
-  {% else %}
-    <span class="pagination-button">{{ site.data.settings.pagination.next_page }}</span>
-  {% endif %}
-</div>
+<section class="section" aria-labelledby="about">
+  <h2 id="about">About</h2>
+  <div class="prose">
+    {{ content }}
+  </div>
+</section>
+
+<section class="section" aria-labelledby="recommendations">
+  <h2 id="recommendations">Recommendations</h2>
+  <div class="quotes">
+    {% for q in site.data.recommendations %}
+    <figure class="quote">
+      <blockquote><p>{{ q.quote }}</p></blockquote>
+      <figcaption><strong>{{ q.name }}</strong><span>{{ q.role }}</span></figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</section>

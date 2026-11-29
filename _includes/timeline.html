@@ -1,0 +1,22 @@
+<ol class="timeline">
+  {% for item in include.items %}
+  <li>
+    <p class="when">
+      {{ item.from }} –
+      {% if item.to %}{{ item.to }}{% else %}<span class="now">present</span>{% endif %}
+    </p>
+    <div class="what">
+      <h2>{{ item.title }}</h2>
+      <p class="org">{{ item.org }}{% if item.client %}, for {{ item.client }}{% endif %}</p>
+      {% if item.points %}
+      <ul>
+        {% for point in item.points %}
+        <li>{{ point | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      {% if item.tools %}<p class="tools">Tools: {{ item.tools | join: ', ' }}</p>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ol>

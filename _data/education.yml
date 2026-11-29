@@ -1,0 +1,46 @@
+# Newest first. Points support Markdown.
+
+- title: MSc Business Analytics & Management
+  org: Rotterdam School of Management, Erasmus University
+  from: Sep 2023
+  to: Jan 2025
+  points:
+    - "Graduated with an 8.2 average, including an exchange to the National University of Singapore and a thesis internship at KPMG."
+    - "Thesis: [*Consent for sale*](/menu/projects#consent-for-sale), on cookie paywalls and what privacy is worth."
+    - "Courses include Machine Learning, Digital Footprint Analysis and Customer Analytics."
+
+- title: Exchange semester
+  org: NUS Business School, National University of Singapore
+  from: Aug 2024
+  to: Jan 2025
+  points:
+    - "Completed with an A− average. Courses include Leadership in the 21st Century, Negotiation and Conflict Management, Marketing Strategy and Predictive Analytics."
+    - "In *Predictive Analytics in Business* (A−) our group built an XGBoost model that predicts flight departure delays."
+
+- title: Honours Programme
+  org: Rotterdam School of Management
+  from: Sep 2020
+  to: Aug 2022
+  points:
+    - "Admitted as part of the top 2.5% of RSM students."
+    - "Learned about entrepreneurship and innovation at Silicon Valley companies such as Google, Microsoft and Salesforce."
+
+- title: LLB Law
+  org: Erasmus School of Law
+  from: Sep 2019
+  to: Jul 2023
+  points:
+    - "Thesis on Dutch collective action and the EU Directive on Representative Actions ([2020/1828](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32020L1828)), with recommendations for implementing it in Dutch law. [Read it](/assets/documents/bachelorthesis_Law.pdf) (PDF, in Dutch)."
+
+- title: BSc Business Administration
+  org: Rotterdam School of Management
+  from: Sep 2019
+  to: Jul 2022
+  points:
+    - "Graduated with honours and an 8.1 average."
+    - "Thesis: *Understanding social media marketing by charitable organisations*."
+
+- title: Gymnasium
+  org: Staring College
+  from: Sep 2013
+  to: Jul 2019
