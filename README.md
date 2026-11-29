@@ -34,6 +34,4 @@ versions use them) and add the new job at the top of `_data/work.yml`.
 
 - No cookies, analytics or third-party requests. The font (Proza Libre by
   Jasper de Waard, SIL OFL) is self-hosted in `assets/fonts`.
-- Keep entries short and timeless: no client names or figures, so the site
-  does not go out of date.
 - Easter eggs live in `assets/js/eggs.js`. Open the browser console for hints.
