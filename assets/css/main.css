@@ -3,8 +3,8 @@
   Type: Proza Libre by Jasper de Waard (Bureau Roffa, Rotterdam), self-hosted, SIL OFL.
   Colour: ink blue on river-mist paper; a deep Maas-at-night navy in dark mode.
 
-  Contents: fonts, tokens, base, layout, header, hero, sections, track record,
-  quotes, timeline, page content, footer, easter eggs, print
+  Contents: fonts, tokens, base, layout, header, hero, sections, quotes,
+  timeline, page content, footer, easter eggs, print
 */
 
 /* Fonts */
@@ -315,50 +315,6 @@ img {
   margin: 0 0 1.5rem;
 }
 
-/* Track record */
-
-.ledger {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.ledger li {
-  display: grid;
-  grid-template-columns: 8rem 1fr;
-  gap: 0 1.5rem;
-  align-items: baseline;
-  padding: 1rem 0;
-  border-bottom: 1px solid var(--rule);
-}
-
-.ledger li:last-child {
-  border-bottom: 0;
-}
-
-.figure {
-  color: var(--accent);
-  font-size: 2rem;
-  font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: -0.03em;
-  font-variant-numeric: lining-nums tabular-nums;
-  white-space: nowrap;
-}
-
-.where {
-  display: block;
-  color: var(--ink-soft);
-  font-size: 0.875rem;
-  margin-top: 0.15rem;
-}
-
-@media (max-width: 30em) {
-  .ledger li {
-    grid-template-columns: 1fr;
-  }
-}
-
 /* Quotes */
 
 .quotes {
@@ -403,7 +359,7 @@ img {
 
 .timeline > li {
   display: grid;
-  grid-template-columns: 9.5rem 1fr;
+  grid-template-columns: 7rem 1fr;
   gap: 0 2rem;
   padding: 1.75rem 0;
   border-top: 1px solid var(--rule);
@@ -430,23 +386,12 @@ img {
 
 .org {
   color: var(--ink-soft);
-  margin: 0.15rem 0 0.75rem;
+  margin: 0.15rem 0 0;
 }
 
-.timeline ul {
-  margin: 0;
-  padding-left: 1.1rem;
-  list-style: disc;
-}
-
-.timeline ul li + li {
-  margin-top: 0.4rem;
-}
-
-.tools {
-  color: var(--ink-soft);
-  font-size: 0.875rem;
-  margin: 0.85rem 0 0;
+.summary {
+  margin: 0.6rem 0 0;
+  max-width: var(--measure);
 }
 
 @media (max-width: 36em) {

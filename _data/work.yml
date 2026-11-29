@@ -1,45 +1,31 @@
 # Newest first. Leave `to` empty for your current job.
-# Points support Markdown (links, *italics*).
+# Keep each summary to one timeless sentence: no client names, no figures.
 
 - title: Data Consultant
   org: Capgemini
-  client: Yamaha Motor Europe
-  from: May 2025
-  to:
-  points:
-    - "Set up a European customer data strategy for Yamaha Motor Europe. Customer segmentation and behavioural analyses show which customer groups create the most value and where the biggest (personalised) growth opportunities are, contributing to a 25% increase in aftersales revenue."
-    - "Part of an international data team that built a Customer Data Platform, so business stakeholders can request analyses or run them themselves."
-    - "Data-driven ad-hoc decisions (SQL and Python) on more efficient motorcycle distribution, sales and aftersales, together generating €200,000 in direct additional sales."
-  tools: [SQL (AWS Athena), Python, AWS, Jira, Confluence]
+  from: 2025
+  summary: "Data and analytics consulting for international clients: customer data strategy, segmentation and customer data platforms."
 
 - title: Thesis Intern, IT Assurance & Advisory
   org: KPMG
-  from: Mar 2024
-  to: Jul 2024
-  points:
-    - "Wrote my master's thesis on cookie paywalls, [*Consent for sale*](/menu/projects#consent-for-sale), and built a machine learning model (XGBoost, Python) that predicts a website's privacy value."
+  from: 2024
+  to: 2024
+  summary: "Wrote my master's thesis on cookie paywalls, [*Consent for sale*](/menu/projects#consent-for-sale)."
 
 - title: Marketing Data Analyst
   org: Erasmus School of Law
-  from: Feb 2022
-  to: Oct 2024
-  points:
-    - "Analysed student data, CRM systems and public data sources to streamline operational processes. In one project I cut manual work by more than 80%, from six weeks to one."
-    - "Built dashboards in Power BI, R Markdown, Python and Excel to optimise marketing strategies and campaigns."
-  tools: [Power BI, R, Python, Microsoft Dynamics, Excel]
+  from: 2022
+  to: 2024
+  summary: "Analysed student, CRM and public data, automated manual processes and built dashboards for marketing."
 
 - title: Intern Operations
   org: MoonBack / Time to Momo
-  from: Sep 2022
-  to: Feb 2023
-  points:
-    - "Developed a strategic customer experience (CX) plan in a start-up environment."
-    - "Mapped processes to define what the start-up needed from a CRM system, and started the implementation."
-    - "Simplified the collection of guest information for hotels with web scraping and data cleaning, including the legal side of scraping."
+  from: 2022
+  to: 2023
+  summary: "Customer experience strategy and CRM preparation for a hospitality start-up."
 
 - title: Business Advisor
   org: PlantMore
-  from: Apr 2019
-  to: Sep 2019
-  points:
-    - "Achieved a 40% revenue increase for an e-commerce furniture retailer with a data-driven business model focused on pricing optimisation."
+  from: 2019
+  to: 2019
+  summary: "Data-driven pricing strategy for an e-commerce furniture retailer."

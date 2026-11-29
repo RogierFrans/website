@@ -1,6 +1,6 @@
 ---
 title: Education
-description: Business analytics, business administration and law, in Rotterdam and Singapore.
+description: Business analytics, business administration and law.
 permalink: /menu/education
 wide: true
 ---

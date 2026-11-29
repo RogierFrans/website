@@ -150,7 +150,7 @@
   function objection() {
     toast(
       "⚖️ Objection sustained.",
-      "Rogier also has a law degree. As chair of a tenants' association he helped secure a court ruling of almost €8 million."
+      "Fun fact: Rogier also has a law degree from Erasmus School of Law."
     );
   }
 

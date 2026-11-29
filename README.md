@@ -9,7 +9,6 @@ Most content lives in plain data files, so you rarely need to touch HTML:
 | What | Where |
 | --- | --- |
 | Homepage intro and About text | `index.md` |
-| Track record (numbers on the homepage) | `_data/results.yml` |
 | Recommendations | `_data/recommendations.yml` |
 | Work experience | `_data/work.yml` |
 | Education | `_data/education.yml` |
@@ -30,4 +29,6 @@ identical to what GitHub Pages runs.
 
 - No cookies, analytics or third-party requests. The font (Proza Libre by
   Jasper de Waard, SIL OFL) is self-hosted in `assets/fonts`.
+- Keep entries short and timeless: no client names or figures, so the site
+  does not go out of date.
 - Easter eggs live in `assets/js/eggs.js`. Open the browser console for hints.

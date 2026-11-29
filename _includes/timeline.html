@@ -2,20 +2,14 @@
   {% for item in include.items %}
   <li>
     <p class="when">
-      {{ item.from }} –
-      {% if item.to %}{{ item.to }}{% else %}<span class="now">present</span>{% endif %}
+      {% if item.to == nil %}{{ item.from }} – <span class="now">now</span>
+      {% elsif item.to == item.from %}{{ item.from }}
+      {% else %}{{ item.from }} – {{ item.to }}{% endif %}
     </p>
     <div class="what">
       <h2>{{ item.title }}</h2>
-      <p class="org">{{ item.org }}{% if item.client %}, for {{ item.client }}{% endif %}</p>
-      {% if item.points %}
-      <ul>
-        {% for point in item.points %}
-        <li>{{ point | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
-        {% endfor %}
-      </ul>
-      {% endif %}
-      {% if item.tools %}<p class="tools">Tools: {{ item.tools | join: ', ' }}</p>{% endif %}
+      <p class="org">{{ item.org }}</p>
+      {% if item.summary %}<p class="summary">{{ item.summary | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
     </div>
   </li>
   {% endfor %}

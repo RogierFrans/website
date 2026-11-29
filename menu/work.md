@@ -1,6 +1,6 @@
 ---
 title: Work
-description: Where I've worked, and what came out of it.
+description: Where I've worked.
 permalink: /menu/work
 wide: true
 ---
