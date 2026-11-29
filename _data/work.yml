@@ -1,0 +1,31 @@
+# Newest first. Leave `to` empty for your current job.
+# Keep each summary to one timeless sentence: no client names, no figures.
+
+- title: Data Consultant
+  org: Capgemini
+  from: 2025
+  summary: "Data and analytics consulting for international clients: customer data strategy, segmentation and customer data platforms."
+
+- title: Thesis Intern, IT Assurance & Advisory
+  org: KPMG
+  from: 2024
+  to: 2024
+  summary: "Wrote my master's thesis on cookie paywalls, [*Consent for sale*](/menu/projects#consent-for-sale)."
+
+- title: Marketing Data Analyst
+  org: Erasmus School of Law
+  from: 2022
+  to: 2024
+  summary: "Analysed student, CRM and public data, automated manual processes and built dashboards for marketing."
+
+- title: Intern Operations
+  org: MoonBack / Time to Momo
+  from: 2022
+  to: 2023
+  summary: "Customer experience strategy and CRM preparation for a hospitality start-up."
+
+- title: Business Advisor
+  org: PlantMore
+  from: 2019
+  to: 2019
+  summary: "Data-driven pricing strategy for an e-commerce furniture retailer."

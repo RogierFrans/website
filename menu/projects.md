@@ -1,32 +1,34 @@
 ---
-layout: page
 title: Projects
+description: Mostly where data and law meet.
 permalink: /menu/projects
 ---
 
+## Consent for sale
 
-## My projects: Where data analytics intersects with legal expertise
+My master's thesis at KPMG, on cookie paywalls: accept tracking, or pay. I
+built a model that predicts what a website's privacy is worth.
 
-Greetings! I am Rogier, a dedicated professional harmonizing the realms of data analytics and legal studies.
+- [Read the thesis](/assets/documents/Thesis_Rogier_Fransen_BAM.pdf) (PDF)
+- [Code on GitHub](https://github.com/RogierFrans/Scriptie)
+{: .links}
 
-### Advocating for tenants' rights
-**Chairman, Stichting Huurdersbelang Stadswonen (Feb'23 – Sept'24)**
+## Standing up for student tenants
 
-In my role as Chairman at Stichting Huurdersbelang Stadswonen, I oversee the advocacy for the rights of over 6,800 tenants.
+As chair of the tenants' association of Stadswonen, Rotterdam's student
+housing provider, I negotiated with housing corporations and took legal steps
+where needed.
 
-![Rogier asking a question during the student housing congres Kences](/assets/img/Foto_Congres.jpg)
+<figure>
+  <img src="/assets/img/Foto_Congres.jpg" width="2000" height="1334" loading="lazy"
+       alt="Rogier, holding a microphone, asks a question from the audience at a student housing congress">
+  <figcaption>Asking a question at the Kences student housing congress.</figcaption>
+</figure>
 
+## Collective action in the EU
 
-### Leadership in academic excellence
-**Chairman of the Master Study Club, RSM STAR (Oct'23 – Present)**
+My law thesis, on how the Netherlands should implement the EU Directive on
+Representative Actions.
 
-As Chairman of the Master Study Club at RSM STAR, I am responsible for steering the academic and professional development activities for master students. This role demands strategic budget management and coordination with external partners.
-
-### Diverse Roles at In Duplo
-**Multiple Committees, In Duplo (Oct'19 – Jul'23)**
-
-My tenure at In Duplo has been marked by versatility, engaging in various roles from organizing study trips to managing in-house days. These experiences have honed my organizational skills and my ability to apply analytics in diverse contexts.
-
-### 'Energietoeslag' in Rotterdam
-
-In a significant community-oriented project, I am currently involved in a Rotterdam's 'energietoeslag' for students initiative. for more information see my [website](energietoeslagrotterdam.nl) (in dutch)
+- [Read the thesis](/assets/documents/bachelorthesis_Law.pdf) (PDF, in Dutch)
+{: .links}
