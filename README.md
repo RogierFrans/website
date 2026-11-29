@@ -8,7 +8,7 @@ Most content lives in plain data files, so you rarely need to touch HTML:
 
 | What | Where |
 | --- | --- |
-| Homepage intro and About text | `index.md` |
+| Homepage: role, employer, tagline and the Plain English / SQL / Legalese intro | `index.md` |
 | Recommendations | `_data/recommendations.yml` |
 | Work experience | `_data/work.yml` |
 | Education | `_data/education.yml` |
@@ -24,6 +24,11 @@ bundle exec jekyll serve
 
 Then open http://localhost:4000. The `github-pages` gem keeps the local build
 identical to what GitHub Pages runs.
+
+## Changing jobs
+
+Update `role` and `employer` at the top of `index.md` (all three intro
+versions use them) and add the new job at the top of `_data/work.yml`.
 
 ## Notes
 

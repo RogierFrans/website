@@ -232,17 +232,124 @@ img {
   margin: 0 0 1.75rem;
 }
 
-.lead {
-  font-size: 1.25rem;
-  line-height: 1.5;
-  margin: 0 0 1rem;
+.tagline {
+  font-size: clamp(1.375rem, 3.6vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--accent);
+  margin: 0 0 2rem;
+}
+
+/* "Read about me in": one introduction, three languages */
+
+.bio {
   max-width: 30rem;
 }
 
-.now {
+.bio-switch {
+  border: 0;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  min-width: 0;
+}
+
+.bio-switch legend {
+  padding: 0;
+  margin-bottom: 0.5rem;
   color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.bio-options {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border-radius: 8px;
+  background: var(--wash);
+}
+
+.bio-options input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
   margin: 0;
-  max-width: 30rem;
+}
+
+.bio-options label {
+  padding: 0.35rem 0.85rem;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.bio-options label:hover {
+  color: var(--ink);
+}
+
+.bio-options input:checked + label {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.bio-options input:focus-visible + label {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.bio-panel {
+  display: none;
+}
+
+.bio-panel p {
+  margin: 0 0 0.75rem;
+}
+
+.bio-plain {
+  display: block;
+}
+
+.bio:has(#bio-sql:checked) .bio-plain,
+.bio:has(#bio-legal:checked) .bio-plain {
+  display: none;
+}
+
+.bio:has(#bio-sql:checked) .bio-sql,
+.bio:has(#bio-legal:checked) .bio-legal {
+  display: block;
+}
+
+.bio-sql pre {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.articles {
+  list-style: none;
+  counter-reset: article;
+  margin: 0;
+  padding: 0;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+.articles li {
+  counter-increment: article;
+  margin-bottom: 0.6rem;
+}
+
+.articles li::before {
+  content: "Art. " counter(article) ".";
+  display: block;
+  font-variant: small-caps;
+  font-weight: 700;
+  font-size: 0.9375rem;
+  color: var(--ink-soft);
 }
 
 .actions {
@@ -319,14 +426,12 @@ img {
 
 .quotes {
   display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
   gap: 2rem;
 }
 
 .quote {
   margin: 0;
-  padding-left: 1.25rem;
-  border-left: 3px solid var(--wash);
-  max-width: var(--measure);
 }
 
 .quote blockquote {
@@ -334,8 +439,21 @@ img {
 }
 
 .quote blockquote p {
-  font-style: italic;
-  margin: 0 0 0.6rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.75rem;
+}
+
+.quote blockquote p::before {
+  content: "“";
+  color: var(--accent);
+}
+
+.quote blockquote p::after {
+  content: "”";
+  color: var(--accent);
 }
 
 .quote figcaption {

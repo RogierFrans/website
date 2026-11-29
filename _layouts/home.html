@@ -1,29 +1,64 @@
 ---
 layout: default
 ---
+{%- assign email = site.data.settings.email -%}
+{%- assign role_lower = page.role | downcase -%}
 <section class="hero">
   <div class="hero-text">
     <h1>Rogier<br>Fransen</h1>
-    <p class="lead">{{ page.intro }}</p>
-    <p class="now">{{ page.now | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+    <p class="tagline">{{ page.tagline }}</p>
+
+    <div class="bio">
+      <fieldset class="bio-switch">
+        <legend>Read about me in</legend>
+        <div class="bio-options">
+          <input type="radio" name="bio" id="bio-plain" checked>
+          <label for="bio-plain">Plain English</label>
+          <input type="radio" name="bio" id="bio-sql">
+          <label for="bio-sql">SQL</label>
+          <input type="radio" name="bio" id="bio-legal">
+          <label for="bio-legal">Legalese</label>
+        </div>
+      </fieldset>
+
+      <div class="bio-panel bio-plain">
+        {{ content }}
+      </div>
+
+      <div class="bio-panel bio-sql">
+<pre><code>SELECT * FROM people
+WHERE name = 'Rogier Fransen';
+
+-[ RECORD 1 ]------------------
+{{ 'role' | append: '          ' | slice: 0, 9 }}| {{ page.role }}
+{{ 'employer' | append: '          ' | slice: 0, 9 }}| {{ page.employer }}
+{{ 'city' | append: '          ' | slice: 0, 9 }}| {{ page.city }}
+{% for fact in page.facts %}{{ fact[0] | append: '          ' | slice: 0, 9 }}| {{ fact[1] }}
+{% endfor %}
+(1 row)</code></pre>
+      </div>
+
+      <div class="bio-panel bio-legal">
+        <ol class="articles">
+          {% for article in page.legalese %}
+          <li>{{ article | replace: '[role]', role_lower | replace: '[employer]', page.employer | replace: '[city]', page.city | replace: '[email]', email | escape }}</li>
+          {% endfor %}
+        </ol>
+      </div>
+    </div>
+
     <p class="actions">
-      <a class="button" href="mailto:{{ site.data.settings.email }}">{% include icon.html name="mail" %}Email me</a>
+      <a class="button" href="mailto:{{ email }}">{% include icon.html name="mail" %}Email me</a>
       {% for item in site.data.settings.social %}{% if item.url != "" %}
       <a class="icon-link" href="{{ item.url }}" rel="me">{% include icon.html name=item.icon %}{{ item.name }}</a>
       {% endif %}{% endfor %}
     </p>
   </div>
+
   <picture class="hero-photo" data-egg="photo">
     <source srcset="{{ '/assets/img/rogier-560.webp' | relative_url }} 560w, {{ '/assets/img/rogier-280.webp' | relative_url }} 280w" sizes="(max-width: 40em) 9rem, 15rem" type="image/webp">
     <img src="{{ '/assets/img/rogier-560.jpg' | relative_url }}" width="560" height="700" alt="Portrait of Rogier Fransen">
   </picture>
-</section>
-
-<section class="section" aria-labelledby="about">
-  <h2 id="about">About</h2>
-  <div class="prose">
-    {{ content }}
-  </div>
 </section>
 
 <section class="section" aria-labelledby="recommendations">
